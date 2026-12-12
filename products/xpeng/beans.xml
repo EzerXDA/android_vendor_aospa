@@ -7,6 +7,12 @@
   <!-- lahaina (SM8350) platform HALs from AOSPA (calcite branches). -->
   <include name="../platforms/lahaina.xml" />
 
+  <!-- Platform overrides required by Motorola sm7325-common on PenguinOS -->
+  <remove-project name="AOSPA/android_system_qcom" />
+  <project path="vendor/qcom/opensource/softap" name="Shivamingale3/android_system_qcom" remote="github" revision="penguin" />
+  <remove-project name="AOSPA/android_hardware_lineage_compat" />
+  <project path="hardware/lineage/compat" name="Shivamingale3/android_hardware_lineage_compat" remote="github" revision="penguin" />
+
   <!-- Device trees (ported from LineageOS lineage-24.0) -->
   <!-- Update name/remote below to your own forks for xpeng, kernel and vendor_xpeng -->
   <project path="device/motorola/xpeng" name="EzerXDA/android_device_motorola_xpeng-penguin" remote="github" revision="penguin" />
