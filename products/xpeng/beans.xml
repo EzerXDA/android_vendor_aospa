@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+     SPDX-FileCopyrightText: Paranoid Android
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+  <!-- lahaina (SM8350) platform HALs from AOSPA (calcite branches). -->
+  <include name="../platforms/lahaina.xml" />
+
+  <!-- Device trees (ported from LineageOS lineage-24.0) -->
+  <!-- Update name/remote below to your own forks for xpeng, kernel and vendor_xpeng -->
+  <project path="device/motorola/xpeng" name="EzerXDA/android_device_motorola_xpeng-penguin" remote="github" revision="penguin" />
+  <project path="device/motorola/sm7325-common" name="Shivamingale3/android_device_motorola_sm7325-common" remote="github" revision="penguin" />
+
+  <!-- Hardware -->
+  <project path="hardware/motorola" name="Shivamingale3/android_hardware_motorola" remote="github" revision="penguin" />
+
+  <!-- Kernel (Shivamingale3 penguin 5.4 + merged xpeng-qgki_defconfig) -->
+  <project path="kernel/motorola/sm7325" name="EzerXDA/android_kernel_motorola_sm7325" remote="github" revision="penguin" />
+
+  <!-- Proprietary blobs (TheMuppets lineage-24.0 + PenguinOS Android.bp/mk adaptations) -->
+  <project path="vendor/motorola/xpeng" name="EzerXDA/proprietary_vendor_motorola_xpeng" remote="github" revision="penguin" />
+  <project path="vendor/motorola/sm7325-common" name="Shivamingale3/proprietary_vendor_motorola_sm7325-common" remote="github" revision="penguin" />
+</manifest>
